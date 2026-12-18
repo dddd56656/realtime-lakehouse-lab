@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime artifacts
+.demo_out/
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+
+# Cluster local volumes / secrets
+cluster/data/
+.env
+*.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

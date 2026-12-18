@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realtime-lakehouse-lab"
+version = "0.1.0"
+description = "Single-machine runnable logistics real-time alert engine, SQLite SCD2 warehouse, and TF-IDF/LR recommender with multi-node cluster blueprints."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "苏炜炜", email = "sww1248002362@163.com" }]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "PyYAML>=6.0",
+    "pytest>=7.0",
+]
+
+[project.scripts]
+lakehouse-lab = "lakehouse.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lakehouse*"]
